@@ -1,0 +1,285 @@
+/* ------------------------------------ */
+/* --- PAGE BASE STYLING --- */
+/* ------------------------------------ */
+.overview-page {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ------------------------------------ */
+/* --- HERO SECTION (unchanged, original style) --- */
+/* ------------------------------------ */
+.overview-hero {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 420px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.overview-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* overlay for text readability */
+  z-index: 0;
+}
+
+.overview-hero-overlay {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.overview-hero-overlay h1 {
+  font-size: 44px;
+  margin-bottom: 8px;
+  font-weight: 800;
+  color: #ffffff !important;
+  text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.overview-hero-overlay p {
+  font-size: 15px;
+  color: #ffffff !important;
+  text-shadow: 0px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.breadcrumb-arrow {
+  margin: 0 5px;
+}
+
+/* ------------------------------------ */
+/* --- ABOUT SECTION --- */
+/* ------------------------------------ */
+.about-overview {
+  padding: 80px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.about-overview h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-overview p {
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* ------------------------------------ */
+/* --- ACHIEVEMENTS SECTION --- */
+/* ------------------------------------ */
+.achievements-overview {
+  padding: 80px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.achievements-title {
+  font-size: 2rem;
+  color: #800000;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.achievements-subtitle {
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.achievement-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 40px 25px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #800000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.achievement-icon {
+  font-size: 40px;
+  color: #800000;
+  margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #800000;
+  margin: 0;
+}
+
+.achievement-card p {
+  font-size: 1rem;
+  color: #333;
+  margin-top: 8px;
+}
+
+@media (max-width: 992px) {
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------ */
+/* --- JOURNEY SECTION --- */
+/* ------------------------------------ */
+.journey-overview {
+  padding: 80px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.journey-title {
+  font-size: 2rem;
+  color: #800000;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.journey-subtitle {
+  color: #666;
+  margin-bottom: 50px;
+  font-size: 1rem;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  background-color: #ccc;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -2px;
+}
+
+.timeline-item {
+  padding: 20px;
+  position: relative;
+  width: 50%;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  right: -10px;
+  background-color: #800000;
+  border-radius: 50%;
+  top: 30px;
+  z-index: 1;
+}
+
+.timeline-item.left {
+  left: 0;
+}
+
+.timeline-item.right {
+  left: 50%;
+}
+
+.timeline-item.right::before {
+  left: -10px;
+}
+
+.timeline-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.timeline-content h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  color: #800000;
+  font-weight: 700;
+}
+
+.timeline-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .timeline::after {
+    left: 20px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 25px;
+  }
+
+  .timeline-item.right {
+    left: 0;
+  }
+
+  .timeline-item::before {
+    left: 10px;
+  }
+}
+
+/* ------------------------------------ */
+/* --- RESPONSIVE HERO --- */
+/* ------------------------------------ */
+@media (max-width: 768px) {
+  .overview-hero {
+    height: 300px;
+    padding: 0 20px;
+  }
+
+  .overview-hero-overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .overview-hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .about-overview h2 {
+    font-size: 1.8rem;
+  }
+}
